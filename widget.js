@@ -46,10 +46,11 @@
   .card{background:var(--pp-card);border-radius:18px;padding:22px 22px 20px;box-shadow:var(--pp-shadow);border:1px solid var(--pp-line);
     display:flex;flex-direction:column;gap:14px;height:100%;position:relative;overflow:hidden}
   .card:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:linear-gradient(90deg,var(--pp-orange),#ff9a6b)}
-  .card .txt{font-size:15.5px;line-height:1.55;margin:0;flex:1;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+  .card .txt{font-size:15.5px;line-height:1.55;margin:0;flex:0 0 auto;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
   .card.open .txt{-webkit-line-clamp:unset;display:block}
   .more{background:none;border:0;padding:0;color:var(--pp-orange);font:inherit;font-size:13px;font-weight:700;cursor:pointer;align-self:flex-start}
   .who{display:flex;align-items:center;gap:12px}
+  .card .who{margin-top:auto}
   .av{width:40px;height:40px;border-radius:50%;flex:0 0 40px;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--pp-navy);overflow:hidden;font-size:15px}
   .av img{width:100%;height:100%;object-fit:cover}
   .who b{display:block;font-size:14.5px}
