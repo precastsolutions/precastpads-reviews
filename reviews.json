@@ -1,0 +1,20 @@
+{
+  "updated": "2026-12-16T00:18:46.501Z",
+  "place": {
+    "name": "Precast Pads",
+    "rating": 5,
+    "count": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Precast+Pads+Eustis+FL",
+    "writeReviewUrl": ""
+  },
+  "reviews": [
+    {
+      "source": "google",
+      "rating": 5,
+      "author": "J L",
+      "text": "Customer service is OUTSTANDING! Highly recommend them for any paver project.",
+      "when": "December 2026",
+      "pinned": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "_howTo": "Hand-picked Google reviews. They always show first, in this order. Copy the name, stars and text exactly as they appear on Google. 'when' is optional, for example 'December 2026'.",
+  "reviews": [
+    {
+      "author": "J L",
+      "rating": 5,
+      "text": "Customer service is OUTSTANDING! Highly recommend them for any paver project.",
+      "when": "December 2026"
+    }
+  ]
+}

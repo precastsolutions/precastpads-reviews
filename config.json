@@ -1,0 +1,14 @@
+{
+  "businessName": "Precast Pads",
+  "placeQuery": "Precast Pads, Eustis, FL",
+  "placeId": "",
+  "minRating": 5,
+  "maxReviews": 12,
+  "fallbackPlace": {
+    "name": "Precast Pads",
+    "rating": 5.0,
+    "count": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Precast+Pads+Eustis+FL",
+    "writeReviewUrl": ""
+  }
+}
