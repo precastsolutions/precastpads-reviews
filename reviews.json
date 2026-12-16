@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T00:18:46.501Z",
+  "updated": "2026-12-16T00:40:38.731Z",
   "place": {
     "name": "Precast Pads",
     "rating": 5,
-    "count": null,
-    "url": "https://www.google.com/maps/search/?api=1&query=Precast+Pads+Eustis+FL",
-    "writeReviewUrl": ""
+    "count": 44,
+    "url": "https://maps.google.com/?cid=1320860241641981114&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "writeReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJZ7brXxyj54gRusQBPWSjVBI"
   },
   "reviews": [
     {
@@ -15,6 +15,61 @@
       "text": "Customer service is OUTSTANDING! Highly recommend them for any paver project.",
       "when": "December 2026",
       "pinned": true
+    },
+    {
+      "id": "places/ChIJZ7brXxyj54gRusQBPWSjVBI/reviews/Ci9DQUlRQUNvZENodHljRjlvT21aalozTlJiWFJtVm01WE1ESnhTSEJGYWxSSGRuYxAB",
+      "source": "google",
+      "author": "Matt Thompson",
+      "authorUrl": "https://www.google.com/maps/contrib/103112781817394626078/reviews",
+      "photo": "https://lh3.googleusercontent.com/a-/ALV-UjVr2y5BVdpdjVU_n1av7X0vZOFFnY2QEeXtmR8YqQAa2JJQS47NDw=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "text": "I highly recommend Rob Redgate and Precast Pads! Having been in the construction industry for over 30 years, I have a great appreciation for people who take pride in their work, value their business relationships, and operate with integrity. Rob is one of those people.\n\nHe is professional, knowledgeable, personable, and genuinely cares about the people he does business with. It's refreshing to work with someone who understands the importance of customer service and building lasting professional relationships.\n\nI wouldn't hesitate to recommend Rob and Precast Pads to anyone in the industry. A great company with great people behind it. Five stars well deserved!",
+      "when": "in the last week",
+      "date": "2026-12-09T21:10:45.860614179Z"
+    },
+    {
+      "id": "places/ChIJZ7brXxyj54gRusQBPWSjVBI/reviews/Ci9DQUlRQUNvZENodHljRjlvT2kxWFFrbGxWRmx6Y0RWcldETllXak5HVFRWMGVFRRAB",
+      "source": "google",
+      "author": "Thomas Pridgen",
+      "authorUrl": "https://www.google.com/maps/contrib/104449508410607118081/reviews",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocJrfwKpP-fDyijXJRd-e-foDyd2H54SXdxyGFrquw6BCsRI5Po=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "text": "⭐⭐⭐⭐⭐\n\nPreCast Pads has been an outstanding company to work with. The quality of their generator pads is second to none—each pad is well-built, consistent, and finished with a level of craftsmanship that reflects pride in their work. They provide a professional product that has helped elevate the appearance of every installation we complete.\n\nAs a generator dealer and installer, we rely on dependable suppliers, and PreCast Pads has consistently exceeded our expectations. If you’re looking for premium precast generator pads and a company that delivers exceptional quality and service, I highly recommend PreCast Pads. They’ve earned our business and our trust.",
+      "when": "4 months ago",
+      "date": "2026-08-05T19:35:02.132733668Z"
+    },
+    {
+      "id": "places/ChIJZ7brXxyj54gRusQBPWSjVBI/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pSRWRuaHNRMWxHVlRSMFgzSXdWR2hRWkcxTGJuYxAB",
+      "source": "google",
+      "author": "michael fili",
+      "authorUrl": "https://www.google.com/maps/contrib/112416843121697746641/reviews",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocKcWYpsI1i0d8U_8nVGGnmxGwS2J0oARJiHywPDCbfnwj5cl38=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "text": "Our Company does high-end residential generator installations. We recently purchased a generator stand from this company. The quality of the product was amazing. The customer service was even better. It is so refreshing and rare to have an experience like we did with Precast.",
+      "when": "5 months ago",
+      "date": "2026-07-13T22:09:21.653911002Z"
+    },
+    {
+      "id": "places/ChIJZ7brXxyj54gRusQBPWSjVBI/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xSMVUzaGpkblZ4ZGxJdGQzSmhRM2w1ZVU1Qk5XYxAB",
+      "source": "google",
+      "author": "John",
+      "authorUrl": "https://www.google.com/maps/contrib/103191944994317198089/reviews",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocIAvBWYTu4DJH7Scvby3w-eCDPkbks_TGH_N_Mwioy_5WsxXA=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "text": "Precast Pads offers an excellent experience from start to finish. Their pads are durable, perfectly engineered, and arrive ready for instant installation on-site. The customer service team is incredibly responsive and always answers when you call. I haven't found a single mean bone in that office. always a pleasure to talk to. Honest pricing and rapid delivery speeds, seals the deal for me for all my project this far. they are the best in the business for sourcing equipment foundations. Highly recommended!",
+      "when": "7 months ago",
+      "date": "2026-05-14T00:05:36.254344664Z"
+    },
+    {
+      "id": "places/ChIJZ7brXxyj54gRusQBPWSjVBI/reviews/Ci9DQUlRQUNvZENodHljRjlvT2t4aFMyOXBaek14VDB4WldtcE9OMVZ3V2tSeVIwRRAB",
+      "source": "google",
+      "author": "Path Electrical Office",
+      "authorUrl": "https://www.google.com/maps/contrib/107946032406925151127/reviews",
+      "photo": "https://lh3.googleusercontent.com/a-/ALV-UjUGg3F9avaq_6DBfpmjoaRt3UJCG44XVsIPSvbjlPJYiejlbE0=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "text": "Rob at precast pads was a pleasure to deal with very responsive. The pads they precast for us were perfect their work is second to none! I highly recommend recommend them!",
+      "when": "a year ago",
+      "date": "2025-11-21T19:32:02.260707618Z"
     }
   ]
 }
